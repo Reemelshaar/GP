@@ -1,0 +1,182 @@
+[
+    {
+        "session_date": "2026-04-11",
+        "summary": "The user is grieving the loss of their dog and expressing feelings of loneliness.",
+        "dominant_mood": "Sadness/Loneliness",
+        "user_facts": {
+            "has_pets": false,
+            "pet_info": "The user's dog passed away recently.",
+            "interests": []
+        }
+    },
+    {
+        "session_date": "2026-04-12",
+        "summary": "The user expressed intense anger and requested reading materials to help manage their emotional state.",
+        "dominant_mood": "Angry",
+        "user_facts": {
+            "has_pets": false,
+            "pet_info": "",
+            "interests": []
+        }
+    },
+    {
+        "session_date": "2026-04-12",
+        "summary": "The user expressed feelings of body insecurity and fear of judgment from others, then requested to switch the conversation language from Arabic to English.",
+        "dominant_mood": "Insecure/Anxious",
+        "user_facts": {
+            "has_pets": false,
+            "pet_info": "",
+            "interests": []
+        }
+    },
+    {
+        "session_date": "2026-04-12",
+        "summary": "The user expressed concerns about social anxiety and requested resources to help manage these feelings.",
+        "dominant_mood": "Anxious",
+        "user_facts": {
+            "has_pets": false,
+            "pet_info": "",
+            "interests": []
+        }
+    },
+    {
+        "session_date": "2026-04-12",
+        "summary": "The user is concerned about their mother's insomnia, which is being exacerbated by their loud dog.",
+        "dominant_mood": "Concerned",
+        "user_facts": {
+            "has_pets": true,
+            "pet_info": "a loud dog",
+            "interests": []
+        }
+    },
+    {
+        "session_date": "2026-04-12",
+        "summary": "The user expressed significant distress, prompting an immediate safety intervention and provision of the national support hotline.",
+        "dominant_mood": "Distressed",
+        "user_facts": {
+            "has_pets": false,
+            "pet_info": "",
+            "interests": []
+        }
+    },
+    {
+        "session_date": "2026-04-12",
+        "summary": "The user is expressing intense anger and impulsive behavior, seeking resources to manage these emotions.",
+        "dominant_mood": "Angry/Overwhelmed",
+        "user_facts": {
+            "has_pets": false,
+            "pet_info": "",
+            "interests": [
+                "reading"
+            ]
+        }
+    },
+    {
+        "session_date": "2026-04-12",
+        "summary": "The user is experiencing emotional or stress-related overeating and requested a translation of the previous advice regarding binge-eating.",
+        "dominant_mood": "Anxious/Stressed",
+        "user_facts": {
+            "has_pets": false,
+            "pet_info": "",
+            "interests": []
+        }
+    },
+    {
+        "session_date": "2026-04-12",
+        "summary": "The user initiated a conversation with a greeting, and the assistant invited them to share their thoughts and feelings.",
+        "dominant_mood": "Neutral",
+        "user_facts": {
+            "has_pets": false,
+            "pet_info": "",
+            "interests": []
+        }
+    },
+    {
+        "session_date": "2026-04-12",
+        "summary": "The user repeatedly asked for a pizza recipe while the assistant provided simple preparation tips and eventually closed the conversation.",
+        "dominant_mood": "Neutral",
+        "user_facts": {
+            "has_pets": false,
+            "pet_info": "",
+            "interests": [
+                "cooking",
+                "pizza"
+            ]
+        }
+    },
+    {
+        "session_date": "2026-04-12",
+        "summary": "The user asked for a recipe for fruit salad, and I provided simple instructions on how to prepare it.",
+        "dominant_mood": "Neutral",
+        "user_facts": {
+            "has_pets": false,
+            "pet_info": "",
+            "interests": [
+                "cooking",
+                "fruit salad"
+            ]
+        }
+    },
+    {
+        "session_date": "2026-04-12",
+        "summary": "The user initiated a casual greeting, and the assistant responded with a friendly inquiry about their day.",
+        "dominant_mood": "Neutral",
+        "user_facts": {
+            "has_pets": false,
+            "pet_info": "",
+            "interests": []
+        }
+    },
+    {
+        "session_date": "2026-04-12",
+        "summary": "The user initially discussed cooking, then expressed distress regarding uncontrollable eating habits. The conversation shifted toward seeking resources, and the session concluded with the user choosing to exit.",
+        "dominant_mood": "Overwhelmed",
+        "user_facts": {
+            "has_pets": false,
+            "pet_info": "",
+            "interests": [
+                "cooking"
+            ]
+        }
+    },
+    {
+        "session_date": "2026-04-28",
+        "summary": "The user expressed concerns about having a food disorder and requested information/articles to help them understand their situation.",
+        "dominant_mood": "Distressed",
+        "user_facts": {
+            "has_pets": false,
+            "pet_info": "",
+            "interests": []
+        }
+    },
+    {
+        "session_date": "2026-04-28",
+        "summary": "The user is grieving the loss of their dog and has requested resources to help them cope with their emotional pain.",
+        "dominant_mood": "Grief",
+        "user_facts": {
+            "has_pets": true,
+            "pet_info": "Dog (deceased)",
+            "interests": []
+        }
+    },
+    {
+        "session_date": "2026-05-06",
+        "summary": "The user expressed feeling bad, and I acknowledged their grief over the loss of their dog while offering support.",
+        "dominant_mood": "Sadness",
+        "user_facts": {
+            "has_pets": true,
+            "pet_info": "The user recently lost their dog.",
+            "interests": []
+        }
+    },
+    {
+        "session_date": "2026-06-08",
+        "summary": "The user is experiencing significant nervousness regarding an upcoming exam today.",
+        "dominant_mood": "Anxious",
+        "user_facts": {
+            "has_pets": false,
+            "pet_info": "",
+            "interests": []
+        }
+    }
+]
